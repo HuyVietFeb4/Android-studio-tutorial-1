@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">App1</string>
+    <string name="button_text">Show</string>
+
+    <string name="radio_button_yes">Yes</string>
+    <string name="radio_button_no">No</string>
+    <string name="radio_button_maybe">Maybe</string>
+    <string name="text_view_question">Do you like programming ?</string>
+
+    <string name="text_view_rate">Rate</string>
+    <string name="text_view_rate_question">What is the rating of SigmaDuck ?</string>
+
+
+    <string name="text_view_toggle">Hello</string>
+
+
+    <string name="text_view_check_question">What is your favorite programming language ?</string>
+    <string name="check_box_Java">Java</string>
+    <string name="check_box_C">C/C++</string>
+    <string name="check_box_Python">Python</string>
+    <string name="button_show_check">Show</string>
+</resources>
